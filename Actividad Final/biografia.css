@@ -1,0 +1,131 @@
+*{
+    margin: 0px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+header{
+    width: 1920px;
+    height: 150px;
+    background-color: white;
+}
+.inicio , .bio , .galeria , .redes{
+    list-style-type: none;
+    display: inline;
+}
+.inicio , .bio , .galeria{
+    float: left;
+    width: 130px;
+    height: 40px;
+    background-color: rgb(220, 196, 243);
+    margin: 50px 100px 10px 30px;
+    padding-top: 5px;
+    padding-bottom: 0px;
+    text-align: center;
+    border-radius: 100px;
+    font-size: 25px;
+}
+.bio{
+    background-color: rgb(146, 98, 190);
+}
+.logo{
+    float: left;
+    width: 50px;
+    height: auto;
+    margin: 35px 0px 0px 50px;
+}
+.bts{
+    float: left;
+    width: 225px;
+    height: auto;
+    margin: 35px 500px 30px 50px;
+}
+footer{
+    background-color: white;
+    width: 1920px;
+    height: 100px;
+    text-align: center;
+}
+.redes{
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+}
+.iconos{
+    padding: 15px;
+}
+.peq{
+    font-size: 12px;
+}
+.banner{
+    padding-top: 5px;
+}
+main{
+    background-color: rgb(220, 196, 243);
+    background-image: url("img/fondo.svg");
+    width: 1920px;
+    height: 3500px;
+}
+
+.quien{
+    width: 550px;
+    height: 350px;
+}
+.caja{
+    width: 1920px;
+    height: 450px;
+}
+
+.foto , .texto{
+    width: 450px;
+    height: 300px;
+    margin: 70px 35px 0px 70px;
+}
+.foto{
+    background-color: white;
+    padding: 20px 20px 90px 20px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+.izq{
+    float: left;
+    margin-left: 40px;
+    text-align: left;
+}
+.der{
+    float: right;
+    text-align: right;
+}
+.letra{
+    margin: 30px;
+}
+.quien{
+    width: 550px;
+    height: 335px;
+    margin-top: 70px;
+    margin-left: 725px;
+    text-align: center;
+    background-color: white;
+    padding-top: 5px;
+    padding-bottom: 15px;
+    border-radius: 50px;
+}
+.fecha{
+    font-size: 35px;
+    color: rgb(146, 98, 190);
+}
+.lila{
+    background-color:rgb(220, 196, 243) ;
+}
+.text{
+    width:700px;
+    height: 450px;
+    float: left;
+    margin: px 0px 0px px;
+}
+.final{
+    margin-top: 120px;
+}
+.nuevo{
+    float: left;
+    margin-left: 50px;
+}

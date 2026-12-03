@@ -1,112 +1,31 @@
 *{
-    margin: 0;
+    font-family:'Times New Roman', Times, serif;
     padding: 0;
-    text-align: center;
+    margin: 0;
 }
-
+body{
+    background-color: #f0f0f0;
+}
 header{
-    border: 2px solid black;
-    width: 1200px;
-    height: 110px;
-    margin: 0 auto;
-    margin-top: 10px;
+    width: 500px;
+    height: 300px;
+    background-image: url(img/chihiro.gif);
+    background-size: 500px 300px;
 }
-
-.logo{
-    width: 1200px;
-    height: 30px;
-    margin-top: 10px;
-    text-align: center;
-}
-
-ul{
-    text-align: center;
-    list-style-type: none;
-    margin: 0 auto;
-    margin-top: 50px;
-}
-
-li{
-    display: inline;
-    margin-right: 30px;
-}
-
-main{
-    margin: 0 auto;
-    border: 2px solid blue;
-    width: 1200px;
-    height: 400px;
-    background-color: blanchedalmond;
-}
-
-.rosa{
-    background-color: pink;
-    float: left;
-    margin: 50px 150px 50px 150px;
-    text-align: center;
-    color: blue;
-}
-
-.scroll{
-    width: 250px;
-    height: 250px;
-    overflow: scroll;
-    padding: 20px;
-}
-.center{
-    width: 220px;
-    height: 90px;
-    padding: 120px 40px 65px 40px;
-}
-
-.abajo{
-    width: 450px;
-    height: 5px;
-    border: 2px pink solid;
-    float: left;
-    margin: 5px 100px 1px 350px;
-    font-size: 15px;
-}
-section{
-    border: 2px solid red;
-    width: 1200px;
-    height: 400px;
-    margin: 0 auto;
-}
-
 .caja{
-    width: 300px;
-    height: 150px;
-    float: left;
-    margin-right: 50px;
-    margin-left: 50px;
-    margin-bottom: 10px;
-    margin-top: 30px;
-    
+    width: 500px;
+    height: 100px;
+    background-color: #e24fa0;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-img{
-    border: 1px solid gray;
-}
-
-footer{
-    border: 2px solid black;
-    width: 1200px;
-    height: 60px;
-    margin: 0 auto;
-}
-
-.rosa:hover{
-    background-color: red;
-}
-
-
-a:visited{
-    color:red
-}
-a:active{
-    color:yellow
-}
 a:link{
-    color:green
+    color:white;
+}
+
+.caja:hover{
+    background-color: #e24f4f;
 }

@@ -1,0 +1,101 @@
+*{
+    margin: 0px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+header{
+    width: 1920px;
+    height: 150px;
+    background-color: white;
+}
+.inicio , .bio , .galeria , .redes{
+    list-style-type: none;
+    display: inline;
+}
+.inicio , .bio , .galeria{
+    float: left;
+    width: 130px;
+    height: 40px;
+    background-color: rgb(220, 196, 243);
+    margin: 50px 100px 10px 30px;
+    padding-top: 5px;
+    padding-bottom: 0px;
+    text-align: center;
+    border-radius: 100px;
+    font-size: 25px;
+}
+.galeria{
+    background-color: rgb(146, 98, 190);
+}
+.logo{
+    float: left;
+    width: 50px;
+    height: auto;
+    margin: 35px 0px 0px 50px;
+}
+.bts{
+    float: left;
+    width: 225px;
+    height: auto;
+    margin: 35px 500px 30px 50px;
+}
+footer{
+    background-color: white;
+    width: 1920px;
+    height: 100px;
+    text-align: center;
+}
+.redes{
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+}
+.iconos{
+    padding: 15px;
+}
+.peq{
+    font-size: 12px;
+}
+main{
+    background-color: rgb(220, 196, 243);
+    width: 1920px;
+    height: 1350px;
+}
+.galeria1{
+    width: 1025px;
+    height: 540px;
+    margin: auto;
+}
+.fotoamarilla{
+    float: left;
+    width: 300px;
+    height: 535px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+.columna{
+    float: left;
+    width: 375px;
+    height: 535px;
+}
+.fotorosa{
+    margin-bottom: 10px;
+}
+.galeria2{
+    width: 1080px;
+    height: 750px;
+    margin: auto;
+}
+.bom{
+    margin-left: 80px;
+    margin-top: 7px;
+}
+.todos{
+    margin-left: 50px;
+}
+.conjunto{
+    padding: 50px;
+}
+.fotovioleta{
+    margin-top: 20px;
+}
