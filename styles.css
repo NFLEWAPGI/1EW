@@ -15,14 +15,13 @@ header{
 .caja{
     width: 500px;
     height: 100px;
-    background-color: #e24fa0;
+    background-color: rgba(201, 30, 95, 0.836);
     margin: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    border-radius: 50px;
+    text-align: center;
 }
 
-a:link{
+a:link ,a:visited{
     color:white;
 }
 
