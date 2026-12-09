@@ -1,5 +1,5 @@
 *{
-    font-family:'Times New Roman', Times, serif;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     padding: 0;
     margin: 0;
 }
@@ -7,18 +7,32 @@ body{
     background-color: #f0f0f0;
 }
 header{
-    width: 500px;
+    width: 1920px;
     height: 300px;
-    background-image: url(img/chihiro.gif);
-    background-size: 500px 300px;
+    background-color: black;
+}
+.gif{
+    width: 600px;
+    height: 300px;
+    background-image: url(img/viento.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 710px;
+    color: white;
 }
 .caja{
     width: 500px;
     height: 100px;
     background-color: rgba(201, 30, 95, 0.836);
-    margin: 10px;
+    margin: 20px;
     border-radius: 50px;
+    margin-left: 710px;
+}
+
+.caja p{
     text-align: center;
+    padding-top: 20px;
+    font-size: 40px;
 }
 
 a:link ,a:visited{
