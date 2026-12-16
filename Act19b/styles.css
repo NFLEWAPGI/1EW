@@ -6,10 +6,8 @@
 
 .contenedor{
     display: flex;
-    width: 1200px;
     height: 200px;
-    margin-top: 350px;
-    margin-left: 350px;
+    margin: 20px 20px;
 }
 
 .naranja{
@@ -42,14 +40,32 @@
     height: 200px;
     background-color: rgb(10, 8, 102);
 }
+.letra{
+    text-align: center;
+    margin-top: 60px;
+    font-size: 50px;
+}
+.texto{
+    text-align: center;
+    font-size: 20px;
+    padding-top: 20px;
+}
 
+.amarillo{ 
+    flex-grow: 2; 
+}
+.azul{ 
+    flex-grow: 1; 
+}
+.celeste{
+    flex-shrink: 15; 
+}
 .contenedor2{
     display: flex;
     justify-content: center;
     width: 1200px;
     height: 100px;
-    margin-top: 30px;
-    margin-left: 350px;
+    margin: 20px auto;
     font-size: 25px;
 }
 
